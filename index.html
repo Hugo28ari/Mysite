@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASI DE SIMPLE S.R.L.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #000000;
+        }
+        section {
+            padding: 100px 10%;
+        }
+        h1, h2, h3, p {
+            font-size: 1.5rem;
+            line-height: 1.6;
+        }
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.4rem; }
+        .hero {
+            position: relative;
+            height: 100vh;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 100px 10%;
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: url('https://plus.unsplash.com/premium_photo-1683121344366-64ebe7fc6f88?q=80&w=1136&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
+            filter: brightness(0.25);
+            z-index: -1;
+        }
+        .btn {
+            margin-top: 30px;
+            padding: 15px 35px;
+            background: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.5rem;
+            display: inline-block;
+        }
+        .two-col {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        .two-col img {
+            width: 45%;
+        }
+        .services-grid,
+        .benefits-grid,
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+        .full-screen {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .contact-form {
+            padding: 80px 10%;
+            background: #ffffff;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 20px;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            border: 2px solid #000;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 1.6rem;
+            background: #000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section class="hero">
+    <h1>ASI DE SIMPLE S.R.L.</h1>
+    <p>
+        Transformamos la gestión empresarial en un proceso claro, estructurado y orientado al crecimiento real. 
+        Nuestra firma acompaña a organizaciones que buscan orden, eficiencia y una visión estratégica que impulse cada proyecto.
+    </p>
+    <a href="#contacto" class="btn">Contactos</a>
+</section>
+
+<!-- 2. ABOUT -->
+<section id="sobre-nosotros">
+    <h2>Perspectiva Que Ordena y Transforma</h2>
+    <div class="two-col">
+        <div>
+            <p>
+                En ASI DE SIMPLE S.R.L. guiamos a empresas en la toma de decisiones estratégicas, construyendo procesos que 
+                generan claridad operativa y permiten un crecimiento sostenible. Nuestro enfoque une metodología, análisis 
+                profundo y una visión práctica de negocio adaptada a cada cliente.
+            </p>
+            <p>
+                Creamos estructuras administrativas ágiles, optimizamos la gestión de proyectos y acompañamos a líderes 
+                que buscan mejorar el funcionamiento de sus organizaciones sin complicaciones innecesarias. Nuestra filosofía 
+                se basa en soluciones simples, medibles y accionables.
+            </p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=1000" alt="Empresa">
+    </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section id="servicios">
+    <h2>Soluciones Que Impulsan Resultados</h2>
+    <div class="services-grid">
+        <div>
+            <h3>Gestión Empresarial Eficiente</h3>
+            <p>
+                Analizamos el funcionamiento interno de la empresa y diseñamos sistemas de trabajo que eliminan 
+                el desorden operativo. Implementamos controles, roles claros y procesos que mejoran la productividad.
+            </p>
+        </div>
+        <div>
+            <h3>Dirección y Gestión de Proyectos</h3>
+            <p>
+                Acompañamos la planificación, ejecución y seguimiento de proyectos estratégicos, garantizando una metodología 
+                clara que reduce riesgos y asegura cumplimiento en plazos y resultados.
+            </p>
+        </div>
+        <div>
+            <h3>Consultoría de Negocios</h3>
+            <p>
+                Proveemos asesoría basada en análisis técnico, enfoque estructural y visión estratégica. Ayudamos 
+                a identificar oportunidades, corregir desviaciones y mejorar la toma de decisiones.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. BENEFITS -->
+<section id="beneficios">
+    <h2>Por Qué Trabajar Con Nosotros</h2>
+    <div class="benefits-grid">
+        <div>
+            <h3>Metodología Clara</h3>
+            <p>
+                Aplicamos un enfoque directo, estructurado y fácil de implementar, permitiendo cambios reales sin 
+                procesos complejos ni confusos.
+            </p>
+        </div>
+        <div>
+            <h3>Acompañamiento Personalizado</h3>
+            <p>
+                Nos involucramos en cada etapa, ofreciendo apoyo continuo y soluciones adaptadas al funcionamiento 
+                específico de tu empresa.
+            </p>
+        </div>
+        <div>
+            <h3>Resultados Medibles</h3>
+            <p>
+                Cada acción tiene un objetivo y cada objetivo un indicador. Nuestro trabajo busca mejorar áreas clave 
+                con impacto tangible.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. PROCESS -->
+<section id="proceso">
+    <h2>Nuestro Camino de Trabajo</h2>
+    <div class="process-grid">
+        <div>
+            <h3>1. Diagnóstico y Observación</h3>
+            <p>
+                Iniciamos con un análisis profundo de la situación real del negocio para identificar puntos críticos 
+                y oportunidades concretas.
+            </p>
+        </div>
+        <div>
+            <h3>2. Diseño de Soluciones</h3>
+            <p>
+                Estructuramos un plan claro con procesos, herramientas y acciones que se adaptan a la dinámica de la empresa.
+            </p>
+        </div>
+        <div>
+            <h3>3. Implementación y Seguimiento</h3>
+            <p>
+                Acompañamos cada etapa del cambio, evaluamos avances y ajustamos estrategias para garantizar resultados sólidos.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. CONTACTS -->
+<section id="contacto" class="full-screen">
+    <div>
+        <h2>Conecta Con Nuestro Equipo</h2>
+        <p>
+            Para consultas, propuestas o inicio de proyectos, estamos disponibles para acompañar tu crecimiento. 
+            Escríbenos y demos el primer paso hacia una gestión más clara y efectiva.
+        </p>
+        <p>
+            Correo: <strong>office@asidesimple.services</strong><br>
+            Dirección: <strong>Diagonal 74 1519 Piso PB, La Plata, Buenos Aires, 1900</strong>
+        </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&q=80&w=1000" alt="Contacto" style="width:45%;">
+</section>
+
+<!-- 7. CONTACT FORM -->
+<section class="contact-form">
+    <h2>Hablemos Sobre Tu Proyecto</h2>
+    <p>
+        Cuéntanos tus objetivos y necesidades. Estamos listos para ayudarte a crear un sistema de gestión más claro y eficiente.
+    </p>
+
+    <form>
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea rows="6" placeholder="Tu mensaje"></textarea>
+        <button type="submit">Enviar Mensaje</button>
+    </form>
+</section>
+
+</body>
+</html>
